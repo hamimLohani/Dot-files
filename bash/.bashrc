@@ -121,3 +121,7 @@ if command -v hstr &> /dev/null; then
     bind '"\C-r": "\C-a hstr -- \C-j"'
     bind '"\C-xk": "\C-a hstr -k \C-j"'
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/Inz_mac/.local/bin:$PATH"
